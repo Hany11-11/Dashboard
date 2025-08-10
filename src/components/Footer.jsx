@@ -1,4 +1,4 @@
-function Footer({ email, phone, address }) {
+const Footer = ({ email, phone, address }) => {
   return (
     <footer className="bg-gray-200 p-4 text-center text-sm">
       <p>Email: {email}</p>

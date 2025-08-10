@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-function Dashboard({ updateHeader, updateNavbar, updateFooter }) {
+const Dashboard =({ updateHeader, updateNavbar, updateFooter })=> {
   const [title, setTitle] = useState("");
   const [imageFile, setImageFile] = useState(null);
   const [links, setLinks] = useState([
