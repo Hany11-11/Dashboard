@@ -15,7 +15,7 @@ const Dashboard =({ updateHeader, updateNavbar, updateFooter })=> {
   const handleImageUpload = async () => {
     if (!imageFile) return;
     const formData = new FormData();
-    formData.append("file", imageFile);
+    formData.append("file", imageFile); 
     formData.append("upload_preset", "Dashboard Header Image");
 
     const res = await fetch(
